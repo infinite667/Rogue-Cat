@@ -17,14 +17,12 @@
 - [How It Works](#-how-it-works)
 - [Prerequisites](#-prerequisites)
 - [Usage](#-usage)
-- [Disclaimer](#-disclaimer)
-- [License](#-license)
 
 ---
 
 ## 🚀 Overview
 
-**Rogue-Cat** is a simple, multi-threaded reverse shell payload written in Python. It establishes a socket connection back to a specified listener IP and port, spawning an interactive `cmd.exe` instance on the target Windows system with redirected standard input, output, and error streams.
+**Rogue-Cat** is a multi-threaded reverse shell payload written in Python. It establishes a socket connection back to a specified listener IP and port, spawning an interactive `cmd.exe` instance on the target Windows system with redirected standard input, output, and error streams.
 
 ---
 
@@ -49,6 +47,6 @@
 
 > **⚠️ Warning:** This tool is intended strictly for educational purposes, authorized security testing, and CTF challenges. 
 
-1. **Set up a listener** on your machine (e.g., using Netcat):
+1. **Set up a listener** on your machine (e.g., using Socat):
    ```bash
    socat -d -d TCP-LISTEN:33413,reuseaddr STDOUT
