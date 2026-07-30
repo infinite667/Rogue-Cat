@@ -51,4 +51,4 @@
 
 1. **Set up a listener** on your machine (e.g., using Netcat):
    ```bash
-   nc -lvnp 33413
+   socat -d -d TCP-LISTEN:33413,reuseaddr STDOUT
