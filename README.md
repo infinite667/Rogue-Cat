@@ -1,5 +1,7 @@
 # 🐾 Rogue-Cat
 
+> A Python Windows reverse-shell research project for authorized security labs.
+
 <div align="center">
 
 [![Python](https://img.shields.io/badge/Python-3.x-blue.svg)](https://www.python.org/)
