@@ -18,16 +18,15 @@
 - [How It Works](#how-it-works)
 - [Prerequisites](#prerequisites)
 - [Usage](#usage)
+- [Researcher](#researcher)
+
+---
 
 ---
 
 > A Python Windows reverse-shell research project for authorized security labs.
 
-
-
-
 </div>
-
 
 ## Overview
 
@@ -60,6 +59,8 @@
    ```bash
    socat -d -d TCP-LISTEN:33413,reuseaddr STDOUT
 
-## Maintainer
+## Researcher
 
-Murat Mehmeti — [infinite667](https://github.com/infinite667).
+**Murat Mehmeti** — [infinite667](https://github.com/infinite667)
+
+[![GitHub](https://img.shields.io/badge/GitHub-infinite667-181717?style=for-the-badge&logo=github)](https://github.com/infinite667)
