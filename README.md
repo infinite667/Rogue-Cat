@@ -1,4 +1,4 @@
-# Rogue-Cat
+<h1 align="center">Rogue-Cat</h1>
 
 <div align="center">
 
